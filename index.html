@@ -19,18 +19,18 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Muhammed Farhan","jobTitle":"Videographer, editor and multimedia specialist","worksFor":{"@type":"Organization","name":"ASTI Academy"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"email":"farhanpc959@gmail.com","sameAs":["https://www.instagram.com/ft.faraaann","https://www.linkedin.com/in/muhammed-farhan-5393ba337"],"knowsLanguage":["English","Malayalam","Hindi","Tamil","Arabic"]}</script>
 <link rel="preload" as="fetch" href="https://farhanpc06.github.io/farhan-videos-3/new.json" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400..700&family=Archivo:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400..700&family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0b0908;--ink:#f4ebe0;--soft:#c4bab0;--line:#f4ebe026;--red:#e8324f;--gut:max(5vw,18px,calc((100vw - 1480px)/2));--out:cubic-bezier(.16,.9,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:56px;background:var(--bg);scrollbar-color:#5b5048 var(--bg)}
 ::selection{background:var(--red);color:#fff}
-body{margin:0;color:var(--ink);font:400 18px/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--red);outline-offset:4px}
-h1,h2{margin:0;font-family:"Bodoni Moda",Didot,serif;font-weight:500;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+h1,h2{margin:0;font-weight:600;font-stretch:calc(var(--w,125)*1%);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
 
 nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:clamp(16px,3vw,38px);padding:10px var(--gut);background:#0b0908b8;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 #bg{position:fixed;z-index:-1;inset:0;width:100%;height:100%;background:linear-gradient(105deg,#2a0710,#0b0908 55%,#0a1c22)}
@@ -50,9 +50,9 @@ nav a[aria-current]::after{transform:none}
 .hero>*{position:relative}
 .shot{width:min(60vw,calc((100svh - 64px)*1.03));--sh:max(430px,calc(100svh - 64px));height:calc(var(--sh)*1.15);margin-bottom:calc(var(--sh)*-.15);pointer-events:none;--m:linear-gradient(#000 60%,#000000eb 67%,#000000c7 74%,#00000094 80.5%,#0000005e 86.5%,#00000030 92%,#00000012 96.5%,transparent);--e:linear-gradient(90deg,#000 80%,#000a 90%,transparent);--c:linear-gradient(68deg,#000 68%,#000c 74%,#0006 82%,#0002 89%,transparent 95%);-webkit-mask:var(--m),var(--e),var(--c);-webkit-mask-composite:source-in;mask:var(--m) intersect,var(--e) intersect,var(--c)}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.say{container-type:inline-size;padding-block:24px}
+.say{container-type:inline-size;padding-block:24px;font-family:Jost,Arial,sans-serif;font-size:18px;line-height:1.55}
 .lock{--fs:min(19cqw,15svh);font-size:var(--fs);margin-bottom:calc(var(--fs)*.3)}
-.lock h1{font-size:1em;line-height:.96;letter-spacing:-.03em}
+.lock h1{font-family:"Bodoni Moda",Didot,serif;font-weight:500;font-stretch:100%;font-size:1em;line-height:.96;letter-spacing:-.03em}
 .lock h1 span,.verb .ln{display:block;width:max-content;white-space:nowrap}
 .verb{font-family:"Bodoni Moda",Didot,serif;--amber:#ffbe73;position:relative;width:max-content;height:1.16em;margin-top:-.02em;font-style:italic;font-weight:500;line-height:1.16;letter-spacing:-.03em;color:var(--amber)}
 .verb .ln{will-change:transform}
@@ -77,8 +77,6 @@ nav a[aria-current]::after{transform:none}
 .bio strong{display:block;margin-bottom:.35em;font-weight:600;color:var(--ink)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @container(max-width:430px){.kit output{flex-basis:100%;margin:0}}
-.ch h2,.cred h2,.end h2{letter-spacing:-.03em;line-height:1.06}
-h2 .wd{display:inline-block;white-space:nowrap}h2 .wd i{display:inline-block;font-style:inherit}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .ico{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid #f4ebe080;transition:background .3s,color .3s}
 .ico:hover{background:var(--ink);color:#15100c}
@@ -111,10 +109,9 @@ h2 .wd{display:inline-block;white-space:nowrap}h2 .wd i{display:inline-block;fon
 .deck p{margin:0 0 1.5em;max-width:30em;font-size:clamp(19px,1.6vw,25px);line-height:1.42;text-wrap:pretty}
 .deck ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .deck li{border-bottom:1px solid var(--line)}
-.deck li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:.26em 0;text-decoration:none;font-family:"Bodoni Moda",Didot,serif;font-weight:500;letter-spacing:-.02em;font-size:clamp(27px,min(3.1vw,4.7vh),52px);line-height:1.22;color:#aaa096;transition:color .45s,padding .6s var(--out)}
+.deck li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:.26em 0;text-decoration:none;font-weight:500;font-stretch:112%;letter-spacing:-.02em;font-size:clamp(25px,min(3vw,4.5vh),50px);line-height:1.22;color:#aaa096;transition:color .45s,padding .6s var(--out)}
 .deck li a.on{color:var(--ink);padding-left:.42em}
-.deck .on span{font-style:italic}
-.deck small{font-family:Jost,sans-serif;font-size:17px;font-weight:500;font-stretch:100%;letter-spacing:0}
+.deck small{font-size:17px;font-weight:500;font-stretch:100%;letter-spacing:0}
 .deck .on small{color:#ff8c9b}
 
 .ch{padding:clamp(50px,10vh,120px) 0 clamp(16px,3vh,40px);--h:clamp(300px,51vh,620px)}
@@ -171,7 +168,7 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-wi
 dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 dialog::backdrop{background:#060504}
 dialog header,dialog footer{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:14px;padding:12px max(16px,2.5vw)}
-dialog header b{display:block;font-family:"Bodoni Moda",Didot,serif;font-weight:600;font-size:clamp(22px,2.2vw,31px);line-height:1.2}
+dialog header b{display:block;font-weight:600;font-stretch:115%;font-size:clamp(19px,2vw,27px);line-height:1.2}
 dialog header span{color:var(--soft);font-size:15px}
 dialog .stage{position:relative;touch-action:pan-y}
 dialog video{width:100%;height:100%;object-fit:contain}
@@ -413,9 +410,9 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches){const c=$('#cursor');
  addEventListener('pointermove',e=>{to(e.clientX,e.clientY);c.classList.toggle('on',!!e.target.closest?.('.pic,.pan')&&!document.querySelector('dialog[open]'))});
  addEventListener('scroll',()=>c.classList.remove('on'),{passive:true})}
 
-// Titles start with open letter spacing and close up, like a film's opening credits
+// Titles widen like an anamorphic lens
 if(window.gsap&&window.ScrollTrigger&&!still){gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});lenis?.on('scroll',ScrollTrigger.update);
- gsap.matchMedia().add('(min-width:900px)',()=>{document.querySelectorAll('.ch h2,.cred h2,.end h2').forEach(h=>{if(!h.querySelector('i')){h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map(w=>`<span class="wd" aria-hidden="true">${[...w].map(c=>`<i>${esc(c)}</i>`).join('')}</span>`).join(' ')}const c=[...h.querySelectorAll('i')],mid=h.closest('.cred')?(c.length-1)/2:0;gsap.fromTo(c,{x:i=>(i-mid)*(h.closest('.split')?.07:.16)+'em',opacity:.25},{x:0,opacity:1,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 58%',scrub:.4}})})});
+ gsap.matchMedia().add('(min-width:900px)',()=>{document.querySelectorAll('.ch h2,.cred h2,.end h2').forEach(h=>gsap.fromTo(h,{'--w':75},{'--w':125,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 55%',scrub:.4}}))});
  document.fonts?.ready.then(()=>ScrollTrigger.refresh())}
 
 // Mark the current section in the menu
