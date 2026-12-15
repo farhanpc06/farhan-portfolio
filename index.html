@@ -246,7 +246,7 @@ dialog video{width:100%;height:100%;object-fit:contain}
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script>
 {
-// To add a video: put the video in video/NN.mp4, and NNp.mp4 (short silent preview) and NN.jpg (cover) in media/, then add a row here.
+// To add a video: put the video NN.mp4 in the repo farhan-videos-1 (even NN) or farhan-videos-2 (odd NN), and NNp.mp4 (short silent preview) and NN.jpg (cover) in media/, then add a row here.
 // Row: [file number, title, client, seconds, width / height (leave out for vertical)]
 const V=9/16,H=16/9;
 const C=[
@@ -366,8 +366,9 @@ where.forEach((_,el)=>spot.observe(el));
 
 // Player
 const dlg=$('#dlg'),dv=$('#dV'),msg=$('#dM');let cur=0,slow;
+const film=n=>`../farhan-videos-${+n%2?2:1}/${n2(n)}.mp4`; // even numbers live in the repo farhan-videos-1, odd ones in farhan-videos-2
 const count=()=>`${cur+1} of ${all.length}`;
-const show=k=>{cur=(k+all.length)%all.length;const v=all[cur];$('#dT').textContent=v.t;$('#dS').textContent=v.name+', '+v.by;$('#dN').textContent=count();msg.textContent='';dv.poster=`media/${n2(v.n)}.jpg`;dv.src=`video/${n2(v.n)}.mp4`;dv.play().catch(()=>{});new Image().src=`media/${n2(all[(cur+1)%all.length].n)}.jpg`};
+const show=k=>{cur=(k+all.length)%all.length;const v=all[cur];$('#dT').textContent=v.t;$('#dS').textContent=v.name+', '+v.by;$('#dN').textContent=count();msg.textContent='';dv.poster=`media/${n2(v.n)}.jpg`;dv.src=film(v.n);dv.play().catch(()=>{});new Image().src=`media/${n2(all[(cur+1)%all.length].n)}.jpg`};
 const calm=()=>clearTimeout(slow);dv.onwaiting=()=>{calm();slow=setTimeout(()=>msg.textContent='Loading video',500)};dv.onplaying=dv.oncanplay=()=>{calm();msg.textContent=''};
 dv.onloadedmetadata=()=>{const q=Math.min(dv.videoWidth,dv.videoHeight);$('#dN').textContent=count()+(q>=1080?', 1080p':'')};
 dv.onerror=()=>{calm();if(dv.getAttribute('src'))msg.textContent='This video didn’t load. Check your connection, then press Next or Previous.'};
