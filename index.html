@@ -10,7 +10,7 @@
 <meta name="author" content="Muhammed Farhan">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://farhanpc06.github.io/farhan-portfolio/">
-<meta property="og:image" content="https://farhanpc06.github.io/farhan-portfolio/media/share.jpg">
+<meta property="og:image" content="https://farhanpc06.github.io/farhan-portfolio/media/share-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,18 +19,18 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Muhammed Farhan","jobTitle":"Videographer, editor and multimedia specialist","worksFor":{"@type":"Organization","name":"ASTI Academy"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"email":"farhanpc959@gmail.com","sameAs":["https://www.instagram.com/ft.faraaann","https://www.linkedin.com/in/muhammed-farhan-5393ba337"],"knowsLanguage":["English","Malayalam","Hindi","Tamil","Arabic"]}</script>
 <link rel="preload" as="fetch" href="https://farhanpc06.github.io/farhan-videos-3/new.json" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:wght@400..700&family=Archivo:wght@700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0b0908;--ink:#f4ebe0;--soft:#c4bab0;--line:#f4ebe026;--red:#e8324f;--gut:max(5vw,18px,calc((100vw - 1480px)/2));--out:cubic-bezier(.16,.9,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:56px;background:var(--bg);scrollbar-color:#5b5048 var(--bg)}
 ::selection{background:var(--red);color:#fff}
-body{margin:0;color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;color:var(--ink);font:400 18px/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--red);outline-offset:4px}
-h1,h2{margin:0;font-weight:600;font-stretch:calc(var(--w,125)*1%);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+h1,h2{margin:0;font-family:"Bodoni Moda",Didot,serif;font-weight:500;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
 
 nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:clamp(16px,3vw,38px);padding:10px var(--gut);background:#0b0908b8;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 #bg{position:fixed;z-index:-1;inset:0;width:100%;height:100%;background:linear-gradient(105deg,#2a0710,#0b0908 55%,#0a1c22)}
@@ -50,9 +50,35 @@ nav a[aria-current]::after{transform:none}
 .hero>*{position:relative}
 .shot{width:min(60vw,calc((100svh - 64px)*1.03));--sh:max(430px,calc(100svh - 64px));height:calc(var(--sh)*1.15);margin-bottom:calc(var(--sh)*-.15);pointer-events:none;--m:linear-gradient(#000 60%,#000000eb 67%,#000000c7 74%,#00000094 80.5%,#0000005e 86.5%,#00000030 92%,#00000012 96.5%,transparent);--e:linear-gradient(90deg,#000 80%,#000a 90%,transparent);--c:linear-gradient(68deg,#000 68%,#000c 74%,#0006 82%,#0002 89%,transparent 95%);-webkit-mask:var(--m),var(--e),var(--c);-webkit-mask-composite:source-in;mask:var(--m) intersect,var(--e) intersect,var(--c)}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.say h1{font-size:clamp(34px,min(5vw,12vh),112px);font-weight:700}
-.say h1 span{display:block}
-.say p{margin:1.3em 0 1.9em;max-width:25em;font-size:clamp(18px,1.6vw,25px);line-height:1.45;color:#efe4d7}
+.say{container-type:inline-size;padding-block:24px}
+.lock{--fs:min(19cqw,15svh);font-size:var(--fs);margin-bottom:calc(var(--fs)*.3)}
+.lock h1{font-size:1em;line-height:.96;letter-spacing:-.03em}
+.lock h1 span,.verb .ln{display:block;width:max-content;white-space:nowrap}
+.verb{font-family:"Bodoni Moda",Didot,serif;--amber:#ffbe73;position:relative;width:max-content;height:1.16em;margin-top:-.02em;font-style:italic;font-weight:500;line-height:1.16;letter-spacing:-.03em;color:var(--amber)}
+.verb .ln{will-change:transform}
+.verb .ln+.ln{position:absolute;inset:0 auto auto 0}
+.verb i{display:inline-block;font-style:inherit;transform-origin:50% 84%}
+.verb .raw{color:#8f8983}
+.verb .key{-webkit-text-stroke:.03em var(--amber);color:#240a10;paint-order:stroke fill}
+.verb u{position:absolute;display:block;pointer-events:none}
+.verb .wipe{top:.1em;bottom:.02em;left:0;width:2px;background:var(--ink)}
+.verb .blade{left:-.12em;right:-.12em;top:.68em;height:2px;background:var(--ink);transform:scaleX(0)}
+.verb .box{inset:.06em -.14em -.04em -.2em}
+.verb .box u{width:.2em;height:.2em;border:2px solid var(--ink)}
+.box u:nth-child(1){top:0;left:0;border-width:2px 0 0 2px!important}.box u:nth-child(2){top:0;right:0;border-width:2px 2px 0 0!important}
+.box u:nth-child(3){bottom:0;left:0;border-width:0 0 2px 2px!important}.box u:nth-child(4){bottom:0;right:0;border-width:0 2px 2px 0!important}
+.box.pts{outline:1.5px solid var(--ink);outline-offset:-1px}.box.pts u{width:9px;height:9px;margin:-4px;background:var(--ink);border:0!important}
+.kit{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:0 0 clamp(18px,3.4svh,32px)}
+.kit button{width:52px;height:52px;padding:0;border:0;background:none;border-radius:12px;transition:transform .5s var(--out),box-shadow .3s}
+.kit button svg{display:block;width:100%;height:100%;border-radius:12px}
+.kit button[aria-pressed=true]{transform:translateY(-6px);box-shadow:0 0 0 2px #12090a,0 0 0 4px var(--ink)}
+.kit output{margin-left:6px;font-weight:600;font-size:18px;white-space:nowrap}
+.say .bio{margin:0 0 clamp(20px,3.6svh,36px);max-width:34em;font-size:clamp(17px,1.35vw,22px);line-height:1.5;color:#e9ddd0;text-wrap:pretty}
+.bio strong{display:block;margin-bottom:.35em;font-weight:600;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@container(max-width:430px){.kit output{flex-basis:100%;margin:0}}
+.ch h2,.cred h2,.end h2{letter-spacing:-.03em;line-height:1.06}
+h2 .wd{display:inline-block;white-space:nowrap}h2 .wd i{display:inline-block;font-style:inherit}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .ico{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:1px solid #f4ebe080;transition:background .3s,color .3s}
 .ico:hover{background:var(--ink);color:#15100c}
@@ -85,9 +111,10 @@ nav a[aria-current]::after{transform:none}
 .deck p{margin:0 0 1.5em;max-width:30em;font-size:clamp(19px,1.6vw,25px);line-height:1.42;text-wrap:pretty}
 .deck ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .deck li{border-bottom:1px solid var(--line)}
-.deck li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:.26em 0;text-decoration:none;font-weight:500;font-stretch:112%;letter-spacing:-.02em;font-size:clamp(25px,min(3vw,4.5vh),50px);line-height:1.22;color:#aaa096;transition:color .45s,padding .6s var(--out)}
+.deck li a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:.26em 0;text-decoration:none;font-family:"Bodoni Moda",Didot,serif;font-weight:500;letter-spacing:-.02em;font-size:clamp(27px,min(3.1vw,4.7vh),52px);line-height:1.22;color:#aaa096;transition:color .45s,padding .6s var(--out)}
 .deck li a.on{color:var(--ink);padding-left:.42em}
-.deck small{font-size:17px;font-weight:500;font-stretch:100%;letter-spacing:0}
+.deck .on span{font-style:italic}
+.deck small{font-family:Jost,sans-serif;font-size:17px;font-weight:500;font-stretch:100%;letter-spacing:0}
 .deck .on small{color:#ff8c9b}
 
 .ch{padding:clamp(50px,10vh,120px) 0 clamp(16px,3vh,40px);--h:clamp(300px,51vh,620px)}
@@ -144,7 +171,7 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-wi
 dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 dialog::backdrop{background:#060504}
 dialog header,dialog footer{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:14px;padding:12px max(16px,2.5vw)}
-dialog header b{display:block;font-weight:600;font-stretch:115%;font-size:clamp(19px,2vw,27px);line-height:1.2}
+dialog header b{display:block;font-family:"Bodoni Moda",Didot,serif;font-weight:600;font-size:clamp(22px,2.2vw,31px);line-height:1.2}
 dialog header span{color:var(--soft);font-size:15px}
 dialog .stage{position:relative;touch-action:pan-y}
 dialog video{width:100%;height:100%;object-fit:contain}
@@ -162,10 +189,7 @@ dialog video{width:100%;height:100%;object-fit:contain}
  .hero::before{display:none}
  .shot{width:100%;height:auto;margin-bottom:-5vw;aspect-ratio:.92;--e:linear-gradient(#000,#000);--c:var(--e)}
  .say{padding:14px var(--gut) 40px}
- .say h1{font-size:clamp(38px,9.4vw,84px)}.say p{margin:1em 0 1.4em}
 }
-@media(max-width:1200px) and (min-aspect-ratio:1/1){.say h1{font-size:clamp(28px,4.3vw,52px)}}
-@media(max-aspect-ratio:1/1) and (min-width:600px){.say h1{font-size:7.6vw}.say h1 span{display:inline}}
 @media(max-width:700px){
  nav{gap:14px}nav a:first-child{font-stretch:100%}
  .ch:not(.fit){--h:clamp(330px,58vh,460px)}
@@ -173,10 +197,8 @@ dialog video{width:100%;height:100%;object-fit:contain}
  #now{right:var(--gut);bottom:82px;justify-content:center;text-align:center}.wall{bottom:140px}#still{right:50%;translate:50% 0}
 }
 @media(prefers-reduced-motion:no-preference){
- .say h1 span{animation:wide 1.6s .2s var(--out) both}
  .hero img{animation:show 1.5s .2s ease both}
  @keyframes show{from{opacity:0}}
- @keyframes wide{from{font-stretch:62%}to{font-stretch:125%}}
  .bar{animation:open 1.3s var(--out) both}
  @keyframes open{from{transform:scaleY(1)}to{transform:scaleY(0)}}
  .fan span{animation:deal .75s var(--out) both}
@@ -199,7 +221,10 @@ dialog video{width:100%;height:100%;object-fit:contain}
 
 <section class="hero" id="top">
 <div class="shot"><img src="media/farhan.jpg" width="1263" height="2000" alt="Muhammed Farhan sitting on dark steps beside a camera on a gimbal, with a red wall behind" fetchpriority="high"></div>
-<div class="say"><h1>Muhammed <span>Farhan</span></h1><p>Videographer, editor and multimedia specialist. Dubai, UAE. Five years of filming and cutting.</p><div class="acts"><a class="go" href="#work">Watch the work</a><a class="ico" href="https://www.instagram.com/ft.faraaann" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg></a><a class="ico" href="https://www.linkedin.com/in/muhammed-farhan-5393ba337" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M7.6 10.6v6M7.6 7.4h.01M11.6 16.6v-6M11.6 13.2c0-3.4 5-3.6 5 0v3.4"/></svg></a></div></div>
+<div class="say"><div class="lock"><h1><span>Muhammed</span> <span>Farhan</span></h1><div class="verb" id="verb" aria-hidden="true"><span class="ln">films</span></div></div>
+<p class="sr">Films, cuts, grades, animates and designs videos.</p>
+<div class="kit" id="kit" role="group" aria-label="Tools I use"><button type="button" data-v="films" aria-label="Camera and lighting" aria-pressed="true"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#b3142f"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="17" width="23" height="18" rx="3.5"/><path d="M32 23.5l10-5.5v16l-10-5.5"/></g></svg></button><button type="button" data-v="cuts" aria-label="Adobe Premiere Pro" aria-pressed="false"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#00005b"/><text x="26" y="34.5" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="25" letter-spacing="-.5" fill="#9f9fff">Pr</text></svg></button><button type="button" data-v="grades" aria-label="DaVinci Resolve" aria-pressed="false"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#20242b"/><g transform="translate(5 4.5) scale(1.75)"><path fill="#4fc3ee" d="M11.961 4.353c-1.976.089-3.204 1.658-3.214 3.29.019 1.443 1.635 3.481 2.884 4.53.12.099.154.109.33.18.062.025.198-.047.327-.135.36-.245.993-.947 1.648-1.738a7.67 7.67 0 0 0 1.031-1.683c.409-.89.261-1.599.235-1.888a3.983 3.983 0 0 0-.99-1.692 3.36 3.36 0 0 0-2.251-.864z"/><path fill="#ee5468" d="M16.133 12.275a10.185 10.185 0 0 0-3.244.61c-.15.058-.26.1-.374.17-.057.036-.11.135-.105.292.017.433.29 1.278.624 2.27.384 1.135 1.066 2.27 1.844 2.74a3.23 3.23 0 0 0 2.53.342c.832-.243 1.595-.868 1.962-1.546.986-1.818.19-3.548-1.121-4.417-.447-.296-1.133-.445-1.89-.46-.074 0-.15-.002-.226-.001z"/><path fill="#c3d64a" d="M7.701 12.313a6.201 6.201 0 0 0-.752.047c-.596.078-.932.273-1.29.51a3.177 3.177 0 0 0-1.365 1.979c-.075.552-.086 1.053.033 1.507.433 1.389 1.326 2.222 2.847 2.452.636.028 1.37-.063 1.99-.45 1.269-.782 2.08-3.17 2.412-4.742.053-.176.035-.357-.013-.42-.005-.067-.044-.113-.19-.183-.398-.192-1.32-.417-2.375-.6a7.68 7.68 0 0 0-1.297-.1z"/></g></svg></button><button type="button" data-v="animates" aria-label="Adobe After Effects" aria-pressed="false"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#00005b"/><text x="26" y="34.5" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="25" letter-spacing="-.5" fill="#cf96fd">Ae</text></svg></button><button type="button" data-v="designs" aria-label="Adobe Photoshop" aria-pressed="false"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="#001e36"/><text x="26" y="34.5" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="25" letter-spacing="-.5" fill="#31a8ff">Ps</text></svg></button><output id="tool" aria-live="off">Camera and lighting</output></div>
+<p class="bio"><strong>Videographer and video editor with over 5 years of experience.</strong> From corporate shoots and hospitality to live events, cars and travel edits, I make brand and social videos that feel like cinema. AI tools help me push the visuals further.</p><div class="acts"><a class="go" href="#work">Watch the work</a><a class="ico" href="https://www.instagram.com/ft.faraaann" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg></a><a class="ico" href="https://www.linkedin.com/in/muhammed-farhan-5393ba337" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M7.6 10.6v6M7.6 7.4h.01M11.6 16.6v-6M11.6 13.2c0-3.4 5-3.6 5 0v3.4"/></svg></a></div></div>
 <div class="bar t"></div><div class="bar b"></div>
 </section>
 
@@ -207,7 +232,7 @@ dialog video{width:100%;height:100%;object-fit:contain}
 <section class="show" aria-label="Selected videos"><div id="scr"><div class="wall"><div class="ring" id="ring"></div></div><p id="now"></p><button id="still" aria-pressed="false">Pause motion</button></div></section>
 
 <section class="deck" id="work"><a class="fan" id="fan" aria-hidden="true" tabindex="-1" href="#ai-content"></a>
-<div><p>Forty-five videos for restaurants, hypermarkets, events and brands, sorted into eight categories.</p><ul id="idx"></ul></div></section>
+<div><p>Videos for restaurants, hypermarkets, events and brands, sorted into eight categories.</p><ul id="idx"></ul></div></section>
 
 <div id="chapters"></div>
 
@@ -217,7 +242,7 @@ dialog video{width:100%;height:100%;object-fit:contain}
 <dl>
 <dt>September 2026 to present</dt><dd>Multimedia specialist, ASTI Academy</dd>
 <dt>2024 to August 2026</dt><dd>Videographer and editor, Nesto Headquarters, UAE<span>Photo and video for campaigns, promotions and corporate events. Ads and social content, food photography and videography, motion graphics and AI visuals, plus equipment, lighting and audio.</span></dd>
-<dt>2021 to 2024</dt><dd>Freelance videographer and editor, India<span>Cinematic videos for weddings, corporate events, shop inaugurations and social events, handled end to end. Promotional videos and reels made to each client's brief.</span></dd>
+<dt>2021 to 2024</dt><dd>Freelance videographer and editor, India<span>Cinematic videos for corporate events, shop inaugurations and social events, handled end to end. Promotional videos and reels made to each client's brief.</span></dd>
 <dt>Camera</dt><dd>Cinematography, camera operation, lighting setup, audio recording and sync</dd>
 <dt>Edit and colour</dt><dd>DaVinci Resolve, Adobe Premiere Pro</dd>
 <dt>Motion and design</dt><dd>Adobe After Effects, Adobe Photoshop</dd>
@@ -292,6 +317,35 @@ scr.addEventListener('dragstart',e=>e.preventDefault());
 scr.addEventListener('click',e=>{const p=e.target.closest('.pan');if(p&&!m)open_(p,+p.dataset.k);m=false})}
 pans.forEach((p,i)=>p.addEventListener('focus',()=>{if(!p.matches(':focus-visible'))return;const a=((i*step+rot)%360+540)%360-180;if(still){rot-=a;turn()}else aim=rot-a}));
 
+// Opening title: "Muhammed Farhan films / cuts / grades / animates / designs". Every verb acts out what it says, and its tool lights up.
+{const verb=$('#verb'),lock=$('.lock'),kit=$('#kit'),tool=$('#tool'),btns=[...kit.children].filter(b=>b.dataset.v),names=[...lock.querySelectorAll('h1 span')],g=window.gsap;
+const words=btns.map(b=>b.dataset.v);let at=0,tl=null,timer=0,held=false,onHero=true,first=true;
+const ruler=document.createElement('span');ruler.className='ln';ruler.style.cssText='position:absolute;visibility:hidden';
+const chars=t=>[...t].map(c=>`<i>${c}</i>`).join('');
+const size=()=>{const st=lock.style;st.setProperty('--fs','100px');
+ let px=100;for(let n=0;n<3;n++){let wide=0;names[0].parentElement.append(ruler);names.forEach(x=>{ruler.textContent=x.textContent;wide=Math.max(wide,ruler.getBoundingClientRect().width)});verb.append(ruler);words.forEach(w=>{ruler.innerHTML=chars(w);wide=Math.max(wide,ruler.getBoundingClientRect().width)});ruler.remove();
+ px=Math.min(px*lock.clientWidth/wide*.99,innerHeight*.15);st.setProperty('--fs',px+'px')}};
+const mark=i=>{btns.forEach((b,k)=>b.setAttribute('aria-pressed',k==i));tool.textContent=btns[i].getAttribute('aria-label')};
+const set=i=>{const l=(c='')=>`<span class="ln ${c}">${chars(words[i])}</span>`,box=c=>`<u class="box ${c}"><u></u><u></u><u></u><u></u></u>`;
+ verb.innerHTML=[l()+box(''),l()+l()+'<u class="blade"></u>',l('raw')+l()+'<u class="wipe"></u>',l(),l('key')+l()+box('pts')][i]};
+const enter=[
+ (t,[a])=>t.fromTo(a,{filter:'blur(22px)',opacity:.2},{filter:'blur(3px)',opacity:1,duration:.5,ease:'power2.out'}).to(a,{filter:'blur(9px)',duration:.22,ease:'sine.inOut'}).to(a,{filter:'blur(0px)',duration:.45,ease:'power2.out'}).from(verb.querySelectorAll('.box u'),{x:i=>i%2?26:-26,y:i=>i<2?-18:18,opacity:0,duration:.6,ease:'power3.out'},.25),
+ (t,[a,b])=>{g.set(a,{clipPath:'inset(-40% -40% 42% -40%)'});g.set(b,{clipPath:'inset(58% -40% -40% -40%)'});t.from(a,{xPercent:-34,opacity:0,duration:.6,ease:'expo.out'}).from(b,{xPercent:34,opacity:0,duration:.6,ease:'expo.out'},0).to('.blade',{scaleX:1,duration:.16,ease:'power4.in'},.95).set('.blade',{transformOrigin:'100% 50%'}).to('.blade',{scaleX:0,duration:.25,ease:'power3.out'}).to(a,{x:'.13em',duration:.12,ease:'power4.out'},1.11).to(b,{x:'-.13em',duration:.12,ease:'power4.out'},1.11).to([a,b],{x:0,duration:.4,ease:'back.out(2.4)'},1.55)},
+ (t,[a,b])=>{const o={p:0},w=verb.querySelector('.wipe'),put=()=>{b.style.clipPath=`inset(-40% ${o.p>99?-40:100-o.p}% -40% -40%)`;w.style.transform=`translateX(${o.p/100*a.offsetWidth}px)`};put();t.from(a,{opacity:0,duration:.35}).to(o,{p:62,duration:.75,ease:'power2.inOut',onUpdate:put},.3).to(o,{p:38,duration:.4,ease:'sine.inOut',onUpdate:put}).to(o,{p:100,duration:.6,ease:'power2.inOut',onUpdate:put}).to(w,{opacity:0,duration:.2})},
+ (t,[a])=>{const c=a.children;t.from(c,{yPercent:120,rotation:i=>i%2?14:-14,opacity:0,duration:.7,stagger:.045,ease:'back.out(2)'}).to(c,{scaleY:1.22,duration:.2,stagger:{each:.05,repeat:1,yoyo:true},ease:'sine.inOut'},1)},
+ (t,[a,b])=>{g.set(b.children,{opacity:0});t.from(a.children,{opacity:0,duration:.3,stagger:.04}).from('.verb .box',{scaleX:.04,scaleY:.3,opacity:0,transformOrigin:'0 0',duration:.7,ease:'expo.out'},.15).to(b.children,{opacity:1,duration:.25,stagger:.06},.85).to(a.children,{opacity:0,duration:.35,stagger:.06},1.05)}];
+const go=(i,after)=>{clearTimeout(timer);tl?.kill();mark(i);const swap=()=>{at=i;set(i);if(!g||still||paused)return;tl=g.timeline();enter[i](tl,[...verb.querySelectorAll('.ln')])};
+ if(!g||still||paused||first){first=false;swap()}else tl=g.timeline().to(verb.querySelectorAll('.ln'),{yPercent:9,opacity:0,duration:.22,ease:'power2.in',onComplete:swap}).to(verb.querySelectorAll('u'),{opacity:0,duration:.15},0);
+ timer=setTimeout(next,3400)};
+const next=()=>{if(still)return;if(held||paused||!onHero||document.hidden||document.querySelector('dialog[open]')){timer=setTimeout(next,700);return}go((at+1)%words.length)};
+btns.forEach((b,i)=>{b.onclick=()=>go(i);b.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse'){held=true;if(i!=at)go(i)}});b.addEventListener('focus',()=>{if(b.matches(':focus-visible'))held=true});b.addEventListener('blur',()=>held=false)});
+kit.addEventListener('pointerleave',()=>held=false);
+new IntersectionObserver(([e])=>onHero=e.isIntersecting).observe(lock);
+const start=()=>{size();if(g&&!still&&!paused)g.from(names,{yPercent:60,opacity:0,duration:1.2,delay:.25,stagger:.12,ease:'expo.out'});
+ if(g&&!still&&!paused){g.from(btns,{y:26,opacity:0,duration:.7,stagger:.07,delay:.9,ease:'back.out(1.8)',clearProps:'all'});g.from('.bio,.say .acts',{y:14,opacity:0,duration:.7,stagger:.035,delay:1.1,ease:'power3.out',clearProps:'all'});verb.innerHTML='';setTimeout(()=>go(0),750)}else go(0);
+ let w=lock.clientWidth,h=innerHeight;addEventListener('resize',()=>{if(lock.clientWidth==w&&(innerWidth<700||innerHeight==h))return;w=lock.clientWidth;h=innerHeight;size()})};
+Promise.race([Promise.all(['500 60px "Bodoni Moda"','italic 500 60px "Bodoni Moda"','400 17px Jost'].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]).then(start,start)}
+
 // Moving background: folds of coloured light, like a cinema curtain. The colours change with each section.
 {const c=$('#bg'),gl=c.getContext('webgl',{alpha:false,antialias:false,powerPreference:'low-power'});
 const tone=[['.hero',[.46,.035,.085],[.17,.03,.16]],['.show',[.03,.20,.27],[.30,.03,.11]],['#work',[.10,.09,.33],[.02,.21,.24]],['#food',[.36,.13,.02],[.34,.03,.08]],['#hospitality-events',[.16,.06,.30],[.33,.10,.05]],['#hypermarket',[.02,.21,.25],[.07,.10,.32]],['#motion',[.31,.03,.17],[.08,.09,.32]],['#my-editorial',[.02,.20,.22],[.31,.12,.03]],['#about',[.34,.15,.025],[.33,.03,.07]]].map(([q,a,b])=>[$(q),a,b]);
@@ -359,9 +413,9 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches){const c=$('#cursor');
  addEventListener('pointermove',e=>{to(e.clientX,e.clientY);c.classList.toggle('on',!!e.target.closest?.('.pic,.pan')&&!document.querySelector('dialog[open]'))});
  addEventListener('scroll',()=>c.classList.remove('on'),{passive:true})}
 
-// Titles widen like an anamorphic lens
+// Titles start with open letter spacing and close up, like a film's opening credits
 if(window.gsap&&window.ScrollTrigger&&!still){gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});lenis?.on('scroll',ScrollTrigger.update);
- gsap.matchMedia().add('(min-width:900px)',()=>{document.querySelectorAll('.ch h2,.cred h2,.end h2').forEach(h=>gsap.fromTo(h,{'--w':75},{'--w':125,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 55%',scrub:.4}}))});
+ gsap.matchMedia().add('(min-width:900px)',()=>{document.querySelectorAll('.ch h2,.cred h2,.end h2').forEach(h=>{if(!h.querySelector('i')){h.setAttribute('aria-label',h.textContent);h.innerHTML=h.textContent.split(' ').map(w=>`<span class="wd" aria-hidden="true">${[...w].map(c=>`<i>${esc(c)}</i>`).join('')}</span>`).join(' ')}const c=[...h.querySelectorAll('i')],mid=h.closest('.cred')?(c.length-1)/2:0;gsap.fromTo(c,{x:i=>(i-mid)*(h.closest('.split')?.07:.16)+'em',opacity:.25},{x:0,opacity:1,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 58%',scrub:.4}})})});
  document.fonts?.ready.then(()=>ScrollTrigger.refresh())}
 
 // Mark the current section in the menu
