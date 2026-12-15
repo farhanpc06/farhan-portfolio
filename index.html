@@ -15,8 +15,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Muhammed Farhan, videographer and editor in Dubai">
-<meta property="og:description" content="45 videos: food, events, hypermarkets, motion graphics and AI content.">
+<meta property="og:description" content="Videos: food, events, hypermarkets, motion graphics and AI content.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Muhammed Farhan","jobTitle":"Videographer, editor and multimedia specialist","worksFor":{"@type":"Organization","name":"ASTI Academy"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"email":"farhanpc959@gmail.com","sameAs":["https://www.instagram.com/ft.faraaann","https://www.linkedin.com/in/muhammed-farhan-5393ba337"],"knowsLanguage":["English","Malayalam","Hindi","Tamil","Arabic"]}</script>
+<link rel="preload" as="fetch" href="https://farhanpc06.github.io/farhan-videos-3/new.json" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
 <style>
@@ -244,9 +245,10 @@ dialog video{width:100%;height:100%;object-fit:contain}
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-<script>
+<script type="module">
 {
 // To add a video: put the video NN.mp4 in the repo farhan-videos-1 (even NN) or farhan-videos-2 (odd NN), and NNp.mp4 (short silent preview) and NN.jpg (cover) in media/, then add a row here.
+// Videos added to the Drive folders come in by themselves: the repo farhan-videos-3 checks Drive, makes the web versions and lists them in new.json.
 // Row: [file number, title, client, seconds, width / height (leave out for vertical)]
 const V=9/16,H=16/9;
 const C=[
@@ -258,7 +260,10 @@ const C=[
 ['motion','Motion Video','Animated greetings, menus and offers.',[[36,'Snacks','VegMe',15],[34,'Lunch O’Clock','VegMe',20,H],[33,'Just For You','Tasty Notes',8],[32,'Happy Onam','Festival greeting',10,1.5],[31,'Eid Mubarak','Foodbook',13],[35,'Onam','Foodbook',15]]],
 ['my-editorial','My Editorial','Cars, travel and fast cuts.',[[38,'Car Edit','Land Cruiser',25],[37,'Car Ceremony','Jaecoo',45],[41,'Kashmir Edit','Travel',38],[40,'Funtoday','Funtoday',30],[39,'Fast Cut Edit','Transitions',73]]],
 ['openings','Opening Ceremony','Ribbon cuttings and first-day crowds.',[[43,'UAQ Opening','Nesto',79,H],[42,'147th Opening','Nesto',48,H],[44,'Muweileh Opening','VegMe',56]]]];
-const $=s=>document.querySelector(s),n2=n=>String(n).padStart(2,'0'),esc=s=>s.replace(/&/g,'&amp;'),time=s=>(s/60|0)+':'+n2(s%60);
+const NEW='https://farhanpc06.github.io/farhan-videos-3/';
+try{const r=await fetch(NEW+'new.json',{signal:AbortSignal.timeout(2000)});for(const v of (await r.json()).videos.reverse())C.find(c=>c[0]==v.cat)?.[3].unshift([+v.n,v.t+'',v.by+'',+v.s,+v.ar||V])}catch{}
+const med=(n,e)=>n>99?NEW+n+e:'media/'+n2(n)+e;
+const $=s=>document.querySelector(s),n2=n=>String(n).padStart(2,'0'),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`),time=s=>(s/60|0)+':'+n2(s%60);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let paused=still;try{paused=paused||localStorage.motion=='off'}catch{}
 const inView=new Set(),run=v=>paused?v.pause():v.play().catch(()=>{});
 const wake=v=>{if(paused)return v.pause();if(!v.src){v.src=v.dataset.src;v.onplaying=()=>v.classList.add('on')}v.play().catch(()=>{})};
@@ -266,16 +271,16 @@ const play='<svg viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><pat
 const arr=d=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="${d}"/></svg>`;
 const all=[];
 $('#idx').innerHTML=C.map((c,i)=>`<li><a href="#${c[0]}" data-i="${i}"><span>${esc(c[1])}</span><small>${c[3].length} videos</small></a></li>`).join('');
-$('#chapters').innerHTML=C.map(([id,name,txt,vs])=>`<section class="ch ${id=='lifestyle'?'split':id=='openings'?'fit':''}" id="${id}"><header><div><h2>${esc(name)}</h2><p>${txt}</p></div><div class="mv"><button aria-label="Previous videos in ${esc(name)}">${arr('M12 4l-6 6 6 6')}</button><button aria-label="More videos in ${esc(name)}">${arr('M8 4l6 6-6 6')}</button></div></header><div class="reel">${vs.map(([n,t,by,s,ar=V])=>{const k=all.push({n,t,by,name})-1;return `<button class="card" data-k="${k}" style="--ar:${ar.toFixed(4)}" aria-label="Play ${t}, ${time(s)}"><span class="pic"><img src="media/${n2(n)}.jpg" alt="" loading="lazy"><video data-src="media/${n2(n)}p.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><i>${play}</i></span><b>${t}</b><span class="by"><span>${by}</span><span>${time(s)}</span></span></button>`}).join('')}</div></section>`).join('');
+$('#chapters').innerHTML=C.map(([id,name,txt,vs])=>`<section class="ch ${id=='lifestyle'?'split':id=='openings'?'fit':''}" id="${id}"><header><div><h2>${esc(name)}</h2><p>${txt}</p></div><div class="mv"><button aria-label="Previous videos in ${esc(name)}">${arr('M12 4l-6 6 6 6')}</button><button aria-label="More videos in ${esc(name)}">${arr('M8 4l6 6-6 6')}</button></div></header><div class="reel">${vs.map(([n,t,by,s,ar=V])=>{const k=all.push({n,t,by,name})-1;return `<button class="card" data-k="${k}" style="--ar:${ar.toFixed(4)}" aria-label="Play ${esc(t)}, ${time(s)}"><span class="pic"><img src="${med(n,'.jpg')}" alt="" loading="lazy"><video data-src="${med(n,'p.mp4')}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><i>${play}</i></span><b>${esc(t)}</b><span class="by"><span>${esc(by)}</span><span>${time(s)}</span></span></button>`}).join('')}</div></section>`).join('');
 
 // Curved cinema wall: the viewer stands inside a ring of playing videos
 const ring=$('#ring'),scr=$('#scr'),now=$('#now'),onWall=[10,38,1,30,12,3,40,13,0,41,15,37,6,21],step=360/onWall.length;
-ring.innerHTML=onWall.map(n=>{const v=all.find(a=>a.n==n);return `<button class="pan" data-k="${all.indexOf(v)}" aria-label="Play ${v.t}, ${v.by}"><img src="media/${n2(n)}.jpg" alt=""><video data-src="media/${n2(n)}p.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></button>`}).join('');
+ring.innerHTML=onWall.map(n=>{const v=all.find(a=>a.n==n);return `<button class="pan" data-k="${all.indexOf(v)}" aria-label="Play ${esc(v.t)}, ${esc(v.by)}"><img src="${med(n,'.jpg')}" alt=""><video data-src="${med(n,'p.mp4')}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></button>`}).join('');
 const pans=[...ring.children];let rot=0,vel=0,R=0,wallOn=false,front=-1,pull=false,aim=null;
 const size=()=>{R=ring.offsetWidth/2/Math.tan(Math.PI/onWall.length)*1.035;pans.forEach((p,i)=>p.style.transform=`rotateY(${i*step}deg) translateZ(${-R}px)`);turn()};
 const turn=()=>{const b=scr.parentElement.getBoundingClientRect(),y=Math.max(0,Math.min(1,1-b.top/innerHeight)),far=still?0:(1-y)*(1-y);ring.style.transform=`translateZ(${R-far*R*1.1}px) rotateY(${rot}deg)`;
  const reach=innerWidth<700?40:72;let best=0,bd=999;pans.forEach((p,i)=>{let a=((i*step+rot)%360+540)%360-180;const d=Math.abs(a);if(d<bd){bd=d;best=i}p.style.setProperty('--d',Math.min(.62,Math.max(0,(d-14)/90)).toFixed(3));const v=p.lastChild,on=wallOn&&d<reach;if(on!=inView.has(v)){if(on){inView.add(v);wake(v)}else{inView.delete(v);v.pause()}}});
- if(best!=front){front=best;const v=all[pans[best].dataset.k];now.innerHTML=`<b>${v.t}</b><span>${v.by}</span>`}};
+ if(best!=front){front=best;const v=all[pans[best].dataset.k];now.innerHTML=`<b>${esc(v.t)}</b><span>${esc(v.by)}</span>`}};
 new ResizeObserver(size).observe(ring);size();
 let lastY=scrollY,wt=0;const spin=t=>{const dt=Math.min(50,t-wt);wt=t;const dy=scrollY-lastY;lastY=scrollY;
  if(wallOn){if(aim!=null){rot+=(aim-rot)*.1;if(Math.abs(aim-rot)<.1)aim=null}else if(!pull){rot+=vel;vel*=.94;if(!paused)rot-=dt*.0042;if(!still)rot-=dy*.035}turn()}requestAnimationFrame(spin)};requestAnimationFrame(spin);
@@ -313,15 +318,15 @@ let T=20,old=0,drawn=-1;const draw=n=>{requestAnimationFrame(draw);if(n-old<32||
 
 // Category fan
 const fan=$('#fan'),rows=[...document.querySelectorAll('#idx a')];let at=-1,hold=false,deckOn=false;
-const picks=C.map(c=>[...c[3]].sort((a,b)=>(a[4]>1)-(b[4]>1)).slice(0,3).map(v=>n2(v[0])));
+const picks=C.map(c=>[...c[3]].sort((a,b)=>(a[4]>1)-(b[4]>1)).slice(0,3).map(v=>v[0]));
 const deal=i=>{if(i==at)return;at=i;rows.forEach((r,k)=>r.classList.toggle('on',k==i));fan.href='#'+C[i][0];const [m,l,r]=picks[i];
- const c=(n,x,a,s,v)=>n?`<span style="--x:${x}%;--r:${a}deg;--s:${s}"><img src="media/${n}.jpg" alt="">${v&&!paused?`<video src="media/${n}p.mp4" muted loop autoplay playsinline></video>`:''}</span>`:'';
+ const c=(n,x,a,s,v)=>n!=null?`<span style="--x:${x}%;--r:${a}deg;--s:${s}"><img src="${med(n,'.jpg')}" alt="">${v&&!paused?`<video src="${med(n,'p.mp4')}" muted loop autoplay playsinline></video>`:''}</span>`:'';
  fan.innerHTML=c(l,-46,-10,.88)+c(r,46,10,.88)+c(m,0,0,1,1);const v=fan.querySelector('video');if(v){v.muted=true;v.play().catch(()=>{})}};
 deal(0);
 rows.forEach((r,i)=>{r.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse'){hold=true;deal(i)}});r.addEventListener('focus',()=>{hold=true;deal(i)});r.addEventListener('blur',()=>hold=false)});
 $('#idx').addEventListener('pointerleave',()=>hold=false);
 const deckSeen=new IntersectionObserver(([e])=>{deckOn=e.isIntersecting;const v=fan.querySelector('video');if(v)deckOn?run(v):v.pause()});deckSeen.observe($('.deck'));
-if(!still){picks.flat().forEach(n=>{new Image().src=`media/${n}.jpg`});setInterval(()=>{if(deckOn&&!hold&&!paused&&!document.hidden)deal((at+1)%C.length)},3200)}
+if(!still){picks.flat().forEach(n=>{new Image().src=med(n,'.jpg')});setInterval(()=>{if(deckOn&&!hold&&!paused&&!document.hidden)deal((at+1)%C.length)},3200)}
 
 // Smooth scrolling
 let lenis=null;
@@ -366,9 +371,9 @@ where.forEach((_,el)=>spot.observe(el));
 
 // Player
 const dlg=$('#dlg'),dv=$('#dV'),msg=$('#dM');let cur=0,slow;
-const film=n=>`../farhan-videos-${+n%2?2:1}/${n2(n)}.mp4`; // even numbers live in the repo farhan-videos-1, odd ones in farhan-videos-2
+const film=n=>n>99?NEW+n+'.mp4':`../farhan-videos-${+n%2?2:1}/${n2(n)}.mp4`; // even numbers live in the repo farhan-videos-1, odd ones in farhan-videos-2
 const count=()=>`${cur+1} of ${all.length}`;
-const show=k=>{cur=(k+all.length)%all.length;const v=all[cur];$('#dT').textContent=v.t;$('#dS').textContent=v.name+', '+v.by;$('#dN').textContent=count();msg.textContent='';dv.poster=`media/${n2(v.n)}.jpg`;dv.src=film(v.n);dv.play().catch(()=>{});new Image().src=`media/${n2(all[(cur+1)%all.length].n)}.jpg`};
+const show=k=>{cur=(k+all.length)%all.length;const v=all[cur];$('#dT').textContent=v.t;$('#dS').textContent=[v.name,v.by].filter(Boolean).join(', ');$('#dN').textContent=count();msg.textContent='';dv.poster=med(v.n,'.jpg');dv.src=film(v.n);dv.play().catch(()=>{});new Image().src=med(all[(cur+1)%all.length].n,'.jpg')};
 const calm=()=>clearTimeout(slow);dv.onwaiting=()=>{calm();slow=setTimeout(()=>msg.textContent='Loading video',500)};dv.onplaying=dv.oncanplay=()=>{calm();msg.textContent=''};
 dv.onloadedmetadata=()=>{const q=Math.min(dv.videoWidth,dv.videoHeight);$('#dN').textContent=count()+(q>=1080?', 1080p':'')};
 dv.onerror=()=>{calm();if(dv.getAttribute('src'))msg.textContent='This video didn’t load. Check your connection, then press Next or Previous.'};
